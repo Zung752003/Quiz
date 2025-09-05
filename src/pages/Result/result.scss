@@ -1,0 +1,27 @@
+.result {
+  &__tag {
+    &--true {
+      color: #fff;
+      background: green;
+      padding: 4px;
+      margin-left: 10px;
+      border-radius: 8px;
+    }
+
+    &--false {
+      color: #fff;
+      background: red;
+      padding: 4px;
+      margin-left: 10px;
+      border-radius: 8px;
+    }
+  }
+  &__item {
+    &--selected {
+      color: red;
+    }
+    &--result {
+      color: green;
+    }
+  }
+}
